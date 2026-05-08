@@ -1,0 +1,25 @@
+# Dependencias Python para correr los pipelines fuera de Docker
+# (los DAGs dentro de Airflow usan _PIP_ADDITIONAL_REQUIREMENTS del .env)
+#
+# Instalar con:
+#   python -m venv venv
+#   source venv/bin/activate     # Linux/Mac
+#   venv\Scripts\activate        # Windows
+#   pip install -r requirements.txt
+
+# Core
+apache-airflow==2.9.0
+apache-airflow-providers-postgres==5.10.0
+apache-airflow-providers-http==4.10.0
+apache-airflow-providers-slack==8.7.0
+
+# Procesamiento de datos
+pandas==2.2.2
+requests==2.32.0
+sqlalchemy==1.4.52
+
+# Luigi (alternativa a Airflow)
+luigi==3.5.1
+
+# Utilidades para los ejercicios
+python-dotenv==1.0.1

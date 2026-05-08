@@ -1,0 +1,25 @@
+# Datos generados por los pipelines
+data/*.csv
+data/*.db
+data/*.parquet
+data/*.json
+data/*.log
+
+# Logs de Airflow
+logs/
+
+# Plugins compilados
+plugins/__pycache__/
+
+# Entorno
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store

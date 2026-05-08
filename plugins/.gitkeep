@@ -1,0 +1,2 @@
+# Carpeta para plugins custom de Airflow (operators propios, hooks, etc.).
+# Vacía por defecto.

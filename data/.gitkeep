@@ -1,0 +1,2 @@
+# Esta carpeta se llenará con los CSV/Parquet/SQLite generados por los DAGs.
+# El archivo .gitkeep solo existe para que git incluya la carpeta vacía.
